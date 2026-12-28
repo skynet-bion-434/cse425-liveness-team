@@ -1,0 +1,6 @@
+data/
+*.pt
+__pycache__/
+.venv/
+results/gradcam_*.png
+results/best.pt
